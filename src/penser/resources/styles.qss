@@ -1,0 +1,94 @@
+QMainWindow, QWidget#root {
+    background: #000000;
+}
+
+QWidget#mainContent {
+    background: #030303;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 20px;
+}
+
+QFrame#sideMenu {
+    background: #030303;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 20px;
+}
+
+QPushButton#toolButton {
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+QFrame#logoMark {
+    background: transparent;
+    border: none;
+}
+
+QFrame#toolSeparator {
+    background: rgba(242, 242, 242, 0.08);
+    border: none;
+    min-height: 1px;
+    max-height: 1px;
+}
+
+QFrame#pageCanvas {
+    background: #000000;
+    border: none;
+    border-radius: 20px;
+}
+
+/* === TOP BAR === */
+
+QFrame#topBar {
+    background: transparent;
+    border: none;
+}
+
+QPushButton#menuButton {
+    background: transparent;
+    border: none;
+    color: #A0A0A0;
+    font-size: 13px;
+    font-weight: 500;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding: 4px 12px;
+}
+QPushButton#menuButton:hover {
+    color: #FFFFFF;
+}
+
+QFrame#topBarPill {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    border-radius: 10px;
+}
+
+QLabel#topBarTitle {
+    color: #E0E0E0;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    letter-spacing: 0.3px;
+}
+
+QLabel#topBarSubtitle {
+    color: #707070;
+    font-size: 11px;
+    font-weight: 500;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+QPushButton#topBarButton {
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+QLabel#pageLabel, QLabel#zoomLabel {
+    color: #A0A0A0;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
